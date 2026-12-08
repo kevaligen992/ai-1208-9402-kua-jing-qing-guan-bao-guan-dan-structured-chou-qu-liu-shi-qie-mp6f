@@ -1,0 +1,85 @@
+{
+  "port_code": "CNSHA",
+  "broker_id": "BRK-SH-8821",
+  "tariff_version": "TARIFF-2026.11-R1",
+  "declarations": [
+    {
+      "decl_id": "DECL-202611-0001",
+      "port": "CNSHA",
+      "currency": "USD",
+      "consignee": "东海精密电子有限公司",
+      "items": [
+        {
+          "line_no": 1,
+          "hs_code": "85044019",
+          "origin": "JP",
+          "description": "工业电源模块 \u7a33\u538b\u5668 \ud83d\udce6",
+          "qty": 120,
+          "unit_value": "45.50",
+          "dual_use": false
+        },
+        {
+          "line_no": 2,
+          "hs_code": "84717010",
+          "origin": "DE",
+          "description": "固态存储控制器 München",
+          "qty": 40,
+          "unit_value": "185.00",
+          "dual_use": false
+        }
+      ]
+    },
+    {
+      "decl_id": "DECL-202611-0002",
+      "port": "CNSHA",
+      "currency": "USD",
+      "consignee": "华南跨境供应链中心",
+      "items": [
+        {
+          "line_no": 1,
+          "hs_code": "62046200",
+          "origin": "VN",
+          "description": "纯棉工装长裤",
+          "qty": 500,
+          "unit_value": "12.80",
+          "dual_use": false
+        },
+        {
+          "line_no": 2,
+          "hs_code": "93019000",
+          "origin": "US",
+          "description": "管制光学瞄具组件",
+          "qty": 2,
+          "unit_value": "1200.00",
+          "dual_use": true
+        },
+        {
+          "line_no": 3,
+          "hs_code": "39269090",
+          "origin": "TH",
+          "description": "防静电包装托盘",
+          "qty": 1000,
+          "unit_value": "0.95",
+          "dual_use": false
+        }
+      ]
+    },
+    {
+      "decl_id": "DECL-202611-0003",
+      "port": "CNSHA",
+      "currency": "USD",
+      "consignee": "北方微电子封装厂",
+      "items": [
+        {
+          "line_no": 1,
+          "hs_code": "85423190",
+          "origin": "KR",
+          "description": "多核信号处理器芯片",
+          "qty": 200,
+          "unit_value": "160.00",
+          "dual_use": true
+        }
+      ]
+    }
+  ]
+}

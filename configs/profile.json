@@ -1,0 +1,29 @@
+{
+  "spool": {
+    "max_buffered_bytes": 65536,
+    "high_watermark_bytes": 49152,
+    "low_watermark_bytes": 16384,
+    "max_chunk_bytes": 8192
+  },
+  "parser": {
+    "max_nesting_depth": 16,
+    "max_string_bytes": 16384,
+    "reject_duplicate_keys": true,
+    "allow_utf8_bom": true
+  },
+  "embargo": {
+    "default_mode": "early_halt",
+    "strict_version_match": true
+  },
+  "initial_tariff_ruleset": {
+    "version": "TARIFF-2026.11-R1",
+    "embargo_hs_prefixes": ["9301", "9302", "2844", "3602", "8710"],
+    "sanctioned_origins": ["KP", "IR", "SY"],
+    "dual_use_hs_prefixes": ["854231", "848620", "901380"],
+    "dual_use_value_threshold_usd": "25000.00"
+  },
+  "vault": {
+    "max_quarantine_entries": 2048,
+    "excerpt_max_bytes": 160
+  }
+}
